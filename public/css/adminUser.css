@@ -1,0 +1,90 @@
+.alert-success {
+    background-color: #D4EDDA;
+    color: #155724;
+    border-radius: 6px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* Bảng */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.table {
+    margin-top: 20px;
+    width: 1128px;
+    max-width: 1128px;  
+    background-color: #fff;
+    border-radius: 8px;
+    table-layout: fixed;
+    border-collapse: collapse;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table thead {
+    background-color: var(--primary);
+    color: #fff;
+    font-weight: 600;
+}
+
+.table thead th {
+    text-align: center;
+    vertical-align: middle;
+    height: 48px;
+    line-height: 48px;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.table thead th:last-child {
+    border-right: none;
+}
+
+.table tbody td {
+    vertical-align: middle;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9rem;
+    color: #222;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    border-right: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.table tbody td:last-child {
+    border-right: none;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Width cố định từng cột */
+.table thead th:nth-child(1),
+.table tbody td:nth-child(1) { width: 8%; }   /* ID */
+.table thead th:nth-child(2),
+.table tbody td:nth-child(2) { width: 25%; }  /* Tên */
+.table thead th:nth-child(3),
+.table tbody td:nth-child(3) { width: 30%; }  /* Email */
+.table thead th:nth-child(4),
+.table tbody td:nth-child(4) { width: 15%; }  /* Vai trò */
+.table thead th:nth-child(5),
+.table tbody td:nth-child(5) { width: 22%; }  /* Hành động */
+
+/* Hover */
+.table tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* Form inline trong hành động */
+.table tbody form.d-inline {
+    display: inline-block;
+    margin: 0;
+}

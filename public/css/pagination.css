@@ -1,0 +1,36 @@
+/* Pagination custom màu xanh lá */
+.pagination {
+    --bs-pagination-active-bg: #28a745;   /* xanh lá */
+    --bs-pagination-active-border-color: #28a745;
+    --bs-pagination-color: #28a745;
+    --bs-pagination-hover-color: #218838;
+    --bs-pagination-focus-color: #218838;
+    --bs-pagination-active-color: #fff;
+    margin-top: 20px;
+}
+
+.page-item .page-link {
+    border-radius: 4px;
+    margin: 0 2px;
+    border: 1px solid #28a74533;
+    color: #28a745;
+    transition: all 0.2s ease-in-out;
+}
+
+.page-item .page-link:hover {
+    background-color: #28a74522;
+    color: #218838;
+}
+
+.page-item.active .page-link {
+    background-color: #28a745 !important;
+    border-color: #28a745 !important;
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.page-item.disabled .page-link {
+    color: #aaa;
+    background-color: #f8f9fa;
+    border-color: #ddd;
+}

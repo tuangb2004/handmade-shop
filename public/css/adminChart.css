@@ -1,0 +1,9 @@
+/* Bọc chart */
+.chart-wrap {
+    min-height: 360px;
+}
+
+.chart-wrap canvas {
+    width: 100% !important;
+    height: 360px !important;
+}

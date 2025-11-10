@@ -1,0 +1,134 @@
+body {
+    overflow: hidden
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Form group */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+/* Nhãn */
+.form-label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #555555;
+    display: block;
+}
+
+/* Input / select / textarea */
+.form-control,
+.form-select,
+textarea {
+    padding: 10px 14px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.2s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+/* Textarea cao hơn */
+textarea.form-control {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Ảnh sản phẩm */
+.image-large {
+    max-width: 160px;
+    max-height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-top: 8px;
+}
+
+/* Container ảnh */
+.form-image {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Nút ngang dưới cùng */
+.form-buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    align-items: center;
+}
+
+.btn-back {
+    background-color: #4CAF50;  
+    color: #222222;
+    border: 1px solid #1d6220;  
+    padding: 8px 8px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: all 0.2s ease;
+}
+
+.btn-back:hover {
+    background-color: #45a049;
+    border-color: #166217;
+}
+
+.btn-back::before {
+    margin-right: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Nút cập nhật - xanh biển */
+.btn-update {
+    background-color: #2196F3;
+    color: #222222;
+    border: 1px solid #1769aa;
+    padding: 10px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-update:hover {
+    background-color: #1976d2;
+    border-color: #0d47a1;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    .form-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .btn-back, .btn-edit {
+        width: 100%;
+    }
+}

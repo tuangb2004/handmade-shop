@@ -1,0 +1,79 @@
+/* Container card người dùng */
+.user-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Tiêu đề card */
+.user-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Card thông tin */
+.user-container .card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e0e0e0;
+    padding: 28px 32px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Bố cục card-body 2 hàng 2 cột */
+.user-container .card-body {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 cột đều nhau */
+    grid-row-gap: 12px; /* khoảng cách giữa 2 hàng */
+    grid-column-gap: 24px; /* khoảng cách giữa 2 cột */
+}
+
+/* Mỗi dòng info liền nhau */
+.user-container .card-body p {
+    margin: 0;
+    font-size: 1rem;
+    color: #222222;
+    line-height: 1.6;
+}
+
+/* Label nổi bật */
+.user-container .card-body strong {
+    font-weight: 600;
+    color: #555555;
+    margin-right: 6px; /* cách nhỏ giữa label và value */
+}
+
+/* Value liền với label */
+.user-container .card-body span.value {
+    font-weight: 500;
+    color: #4CAF50; /* accent xanh lá */
+}
+
+/* Nút quay lại nổi bật */
+.btn-secondary {
+    background-color: #4CAF50;
+    color: #222222;
+    border: 2px solid #1d6220;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    margin-top: 24px;
+    cursor: pointer;
+}
+
+/* Icon mũi tên trước nút */
+.btn-secondary::before {
+    margin-right: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}

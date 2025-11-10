@@ -1,0 +1,471 @@
+body {
+    overflow-y: hidden;
+}
+.flashsale-edit {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
+    height: 580px;
+    border-radius: 12px;
+}
+
+.ticket-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ticket-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.ticket-title h2 {
+    background: linear-gradient(45deg, #ff6b6b, #ffd93d, #ff6b6b);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.2rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: gradientShift 3s ease-in-out infinite;
+    margin: 0;
+}
+
+.ticket-title i {
+    font-size: 2rem;
+    color: #ff6b6b;
+    animation: fireFlicker 1.5s ease-in-out infinite alternate;
+}
+
+.product-name {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+@keyframes gradientShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+@keyframes fireFlicker {
+    0% { transform: scale(1) rotate(-2deg); }
+    100% { transform: scale(1.1) rotate(2deg); }
+}
+
+.ticket-container {
+    perspective: 1000px;
+}
+
+.ticket {
+    background: white;
+    border-radius: 0;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+}
+
+/* Ticket perforation effects */
+.ticket-perforation-top,
+.ticket-perforation-bottom {
+    height: 20px;
+    background: white;
+    position: relative;
+    z-index: 2;
+}
+
+.ticket-perforation-top::before,
+.ticket-perforation-bottom::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 0px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 20px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 40px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 60px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 80px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 100px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 120px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 140px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 160px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 180px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 200px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 220px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 240px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 260px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 280px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 300px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 320px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 340px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 360px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 380px 10px, transparent 5px, white 5px),
+        radial-gradient(circle at 400px 10px, transparent 5px, white 5px);
+    background-size: 20px 100%;
+}
+
+.ticket-perforation-bottom::before {
+    transform: rotate(180deg);
+}
+
+.ticket-body {
+    padding: 0;
+}
+
+.ticket-content {
+    padding: 40px 30px;
+    background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+}
+
+.price-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.price-group {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    border: 2px solid #e8ecf4;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.price-group:hover {
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+    transform: translateY(-2px);
+}
+
+.price-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #4a5568;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.price-label i {
+    font-size: 1.2rem;
+    color: #4caf50;
+}
+
+.price-input-wrapper {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.price-input {
+    width: 100%;
+    padding: 15px 50px 15px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: #f8fafc;
+    transition: all 0.3s ease;
+}
+
+.price-input:focus {
+    outline: none;
+    border-color: #4caf50;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    background: white;
+}
+
+.currency {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #718096;
+    font-weight: 600;
+}
+
+.price-display {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #2d3748;
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, #4caf50, #388e3c);
+    color: white;
+    border-radius: 10px;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.sale-price-group {
+    position: relative;
+}
+
+.discount-badge {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: linear-gradient(45deg, #ff4757, #ff3838);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-weight: 900;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(255, 71, 87, 0.3);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #ff4757;
+    animation: pulse 2s infinite;
+    z-index: 10;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Ice effect (< 10%) */
+.ice-effect {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    border-color: #2196f3;
+    animation: iceShimmer 2s ease-in-out infinite;
+}
+
+.ice-badge {
+    background: linear-gradient(45deg, #2196f3, #03a9f4);
+    border-color: #2196f3;
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.4);
+}
+
+.ice-badge::before {
+    content: '❄️';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    font-size: 0.8rem;
+    animation: snowfall 2s linear infinite;
+}
+
+@keyframes iceShimmer {
+    0%, 100% { box-shadow: 0 8px 25px rgba(33, 150, 243, 0.1); }
+    50% { box-shadow: 0 8px 35px rgba(33, 150, 243, 0.2), inset 0 1px 3px rgba(33, 150, 243, 0.1); }
+}
+
+@keyframes snowfall {
+    0% { transform: translateY(-10px) rotate(0deg); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(10px) rotate(360deg); opacity: 0; }
+}
+
+/* Warm effect (30-49%) */
+.warm-effect {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffcc02 100%);
+    border-color: #ff9800;
+    animation: warmGlow 2s ease-in-out infinite;
+}
+
+.warm-badge {
+    background: linear-gradient(45deg, #ff9800, #ffb74d);
+    border-color: #ff9800;
+    box-shadow: 0 4px 15px rgba(255, 152, 0, 0.4);
+}
+
+.warm-badge::before {
+    content: '🔥';
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    font-size: 0.8rem;
+    animation: warmFlicker 1.5s ease-in-out infinite;
+}
+
+@keyframes warmGlow {
+    0%, 100% { box-shadow: 0 8px 25px rgba(255, 152, 0, 0.1); }
+    50% { box-shadow: 0 8px 35px rgba(255, 152, 0, 0.25), inset 0 1px 3px rgba(255, 152, 0, 0.1); }
+}
+
+@keyframes warmFlicker {
+    0%, 100% { transform: scale(1) rotate(-5deg); }
+    50% { transform: scale(1.1) rotate(5deg); }
+}
+
+/* Fire effect (≥ 50%) */
+.fire-effect {
+    background: linear-gradient(135deg, #ffebee 0%, #ff5722 100%);
+    border-color: #f44336;
+    animation: fireIntensity 1.5s ease-in-out infinite;
+}
+
+.fire-badge {
+    background: linear-gradient(45deg, #f44336, #ff5722);
+    border-color: #f44336;
+    box-shadow: 0 4px 20px rgba(244, 67, 54, 0.5);
+    animation: fireFlame 1s ease-in-out infinite;
+}
+
+.fire-badge::before {
+    content: '🔥';
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    font-size: 1rem;
+    animation: fireIntense 0.8s ease-in-out infinite alternate;
+}
+
+.fire-badge::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #ff6b6b, #ffd93d, #ff6b6b);
+    border-radius: 25px;
+    z-index: -1;
+    animation: fireAura 2s linear infinite;
+}
+
+@keyframes fireIntensity {
+    0%, 100% { 
+        box-shadow: 0 8px 25px rgba(244, 67, 54, 0.15);
+        transform: translateY(0px);
+    }
+    50% { 
+        box-shadow: 0 12px 40px rgba(244, 67, 54, 0.4), inset 0 2px 4px rgba(244, 67, 54, 0.2);
+        transform: translateY(-1px);
+    }
+}
+
+@keyframes fireFlame {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.05) rotate(1deg); }
+    75% { transform: scale(1.03) rotate(-1deg); }
+}
+
+@keyframes fireIntense {
+    0% { transform: scale(1) rotate(-10deg); }
+    100% { transform: scale(1.2) rotate(10deg); }
+}
+
+@keyframes fireAura {
+    0%, 100% { opacity: 0.3; transform: rotate(0deg); }
+    50% { opacity: 0.6; transform: rotate(180deg); }
+}
+
+.ticket-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e2e8f0, transparent);
+    margin: 30px 0;
+    position: relative;
+}
+
+.ticket-divider::before {
+    position: absolute;
+    left: 50%;
+    top: -10px;
+    transform: translateX(-50%);
+    background: white;
+    padding: 0 10px;
+    font-size: 1.2rem;
+}
+
+.button-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.btn-back {
+    background: linear-gradient(135deg, #f44336, #e53935);
+    color: white;
+    flex: 1;
+}
+
+.btn-back:hover {
+    background: linear-gradient(135deg, #e53935, #d32f2f);
+    color: white;
+}
+
+.btn-save {
+    background: linear-gradient(135deg, #4caf50, #43a047);
+    color: white;
+    flex: 2;
+}
+
+.btn-save:hover {
+    background: linear-gradient(135deg, #43a047, #388e3c);
+    color: white;
+}
+
+.btn i {
+    font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .flashsale-edit {
+        padding: 10px;
+    }
+    
+    .price-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .button-section {
+        flex-direction: column-reverse;
+    }
+    
+    .ticket-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .product-name {
+        font-size: 1.1rem;
+        padding: 8px 16px;
+    }
+    
+    .ticket-content {
+        padding: 25px 20px;
+    }
+}

@@ -1,0 +1,57 @@
+.report-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+/* Nút filter */
+.report-filters {
+    display: flex;
+    gap: 10px;
+}
+
+.report-filters button {
+    padding: 8px 18px;
+    border: 1px solid #4CAF50;
+    background-color: #fff;
+    color: #4CAF50;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.report-filters button:hover,
+.report-filters button.active {
+    background-color: #4CAF50;
+    color: #fff;
+}
+
+/* Nút xuất báo cáo */
+.report-export {
+    display: flex;
+    gap: 10px;
+}
+
+.report-export button {
+    padding: 8px 18px;
+    border: 1px solid #2196F3;
+    background-color: #2196F3;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.report-export button:hover {
+    background-color: #1976D2;
+}
+
+/* Canvas wrapper */
+.report canvas {
+    width: 100% !important;
+    height: 100% !important;
+}

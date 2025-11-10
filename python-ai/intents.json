@@ -1,0 +1,1031 @@
+{
+  "tags": [
+    "chao_hoi", "gioi_thieu_shop", "gio_mo_cua", "loi_cam_on", "tam_biet",
+    "hoi_gia", "hoi_con_hang", "hoi_mau_sac", "hoi_kich_thuoc", "hoi_chat_lieu",
+    "hoi_xuat_xu", "hoi_so_luong_toi_thieu", "hoi_mau_moi", "hoi_ban_chay", "hoi_goi_y_qua",
+    "hoi_combo", "hoi_giam_gia_so_luong", "hoi_bao_quan", "hoi_san_pham_tuong_tu", "hoi_co_san",
+    "hoi_gia_chung", "hoi_khuyen_mai", "hoi_ma_giam_gia", "hoi_freeship", "hoi_tra_gop", "hoi_gia_si",
+    "hoi_phi_ship", "hoi_thoi_gian_giao", "hoi_ship_tinh_xa", "hoi_ship_quoc_te", "hoi_don_vi_van_chuyen",
+    "hoi_theo_doi_don", "hoi_cod", "hoi_thanh_toan_momo", "hoi_thanh_toan_ngan_hang", "hoi_doi_dia_chi",
+    "dat_hang", "them_gio_hang", "xoa_gio_hang", "xem_gio_hang", "sua_so_luong", "xac_nhan_don", "huy_don",
+    "hoi_chinh_sach_doi_tra", "hoi_dieu_kien_doi_tra", "hoi_bao_hanh", "hoi_doi_size_mau", "hoi_thu_tuc_doi_tra", "hoi_thoi_gian_xu_ly",
+    "hoi_chinh_sach_bao_mat", "hoi_chinh_sach_thanh_toan", "hoi_chinh_sach_van_chuyen", "hoi_khach_hang_than_thiet", "hoi_hoan_tien", "hoi_ban_si",
+    "gui_feedback", "khieu_nai", "hoi_tu_van", "hoi_workshop", "hoi_lien_he_cskh"
+  ],
+  "intents": [
+    {
+      "tag": "chao_hoi",
+      "patterns": [
+        "xin chào", "chào shop", "hello", "hi", "hey", "chào bạn", "chào buổi sáng", "chào buổi chiều",
+        "chào buổi tối", "chào nhé", "alo shop", "chào hàng", "hi shop", "hello shop", "chào cả nhà",
+        "xin chào shop handmade", "chào bạn ơi", "hi bạn", "chào anh chị", "chào mọi người", 
+        "hola", "chào shop nhé", "chào buổi trưa", "hi handmade", "hello bạn ơi"
+      ],
+      "responses": [
+        "Chào bạn! 👋 Mình là chatbot hMADE. Bạn đang tìm sản phẩm handmade nào?",
+        "Xin chào! hMADE rất vui được hỗ trợ bạn. Bạn cần tư vấn gì hôm nay?",
+        "Hi bạn! Bạn muốn xem loại sản phẩm handmade nào nhất? 😊"
+      ]
+    },
+    {
+      "tag": "gioi_thieu_shop",
+      "patterns": [
+        "shop bán gì", "giới thiệu shop", "shop làm gì", "hMADE là gì", "shop có gì đặc biệt",
+        "shop chuyên gì", "cửa hàng bán gì", "shop handmade làm gì", "giới thiệu cửa hàng",
+        "hMADE có gì hay", "shop này thế nào", "cửa hàng có gì", "shop của bạn là gì",
+        "tìm hiểu về shop", "hMADE bán sản phẩm gì", "shop nổi tiếng gì", "shop có gì độc đáo",
+        "giới thiệu hMADE", "shop handmade nào hot", "cửa hàng chuyên gì", "shop có gì mới",
+        "bạn bán đồ gì", "shop này làm gì", "tìm hiểu hMADE", "shop có gì nổi bật"
+      ],
+      "responses": [
+        "hMADE chuyên cung cấp đồ handmade độc đáo 🎨: vòng tay, vòng cổ, nhẫn, túi xách, ví, dreamcatcher, phụ kiện tóc… Tất cả đều được làm thủ công tỉ mỉ!",
+        "Shop mình làm các sản phẩm handmade 100% thủ công, từ phụ kiện thời trang đến đồ trang trí, quà tặng ý nghĩa 🌿"
+      ]
+    },
+    {
+      "tag": "gio_mo_cua",
+      "patterns": [
+        "shop mở cửa mấy giờ", "giờ làm việc", "bao giờ mở cửa", "shop đóng cửa lúc nào",
+        "giờ hoạt động shop", "mấy giờ shop mở", "shop làm việc khi nào", "giờ nào shop online",
+        "shop có online không", "mấy giờ đóng cửa", "giờ shop hoạt động", "shop làm việc đến mấy giờ",
+        "shop mở cửa hôm nay không", "giờ mở cửa cửa hàng", "shop làm việc cuối tuần không",
+        "giờ hoạt động online", "shop mở từ mấy giờ", "shop có làm tối không", "thời gian làm việc",
+        "shop có mở 24/7 không", "giờ nào liên hệ được shop", "shop hoạt động thế nào",
+        "mấy giờ shop bắt đầu", "shop có làm buổi tối không", "giờ shop trả lời tin nhắn"
+      ],
+      "responses": [
+        "Shop hMADE phục vụ online 24/7 bạn nhé! Bạn có thể đặt hàng bất cứ lúc nào qua chatbot hoặc fanpage 🕐",
+        "Shop mở cửa trực tuyến cả ngày, bạn cứ thoải mái nhắn tin, mình sẽ hỗ trợ ngay! 😊"
+      ]
+    },
+    {
+      "tag": "loi_cam_on",
+      "patterns": [
+        "cảm ơn", "thanks", "thank you", "cảm ơn shop", "cảm ơn bạn", "cảm ơn nhiều",
+        "thanks shop", "cảm ơn nhé", "thank you shop", "cảm ơn nha", "thanks bạn",
+        "cảm ơn nhiều lắm", "thank you nhiều", "cảm ơn shop nhiều", "thanks nhiều nhé",
+        "cảm ơn bạn ơi", "thanks nha", "cảm ơn shop hỗ trợ", "thank you bạn ơi", "cảm ơn rất nhiều",
+        "cảm ơn đã giúp", "thanks shop nhiều", "cảm ơn shop nha", "thank you nha", "cảm ơn bạn nhiều"
+      ],
+      "responses": [
+        "Không có gì bạn nhé! 😊 Cần gì cứ hỏi mình.",
+        "Rất vui được hỗ trợ bạn! Chúc bạn tìm được sản phẩm ưng ý 🌸"
+      ]
+    },
+    {
+      "tag": "tam_biet",
+      "patterns": [
+        "tạm biệt", "bye", "hẹn gặp lại", "chào tạm biệt", "bye bye", "goodbye",
+        "see you", "hẹn gặp shop", "tạm biệt shop", "bye bạn", "chào nhé", "gặp lại sau",
+        "tạm biệt nha", "see you later", "hẹn gặp lại nhé", "bye shop", "chào tạm biệt bạn",
+        "tạm biệt nhé shop", "goodbye bạn ơi", "hẹn gặp lại shop nhé", "bye nha",
+        "chào tạm biệt nha", "gặp lại sau nha", "tạm biệt bạn ơi", "see you shop"
+      ],
+      "responses": [
+        "Tạm biệt bạn! Hẹn gặp lại bạn sớm nhé 🌸",
+        "Bye bạn! Chúc bạn một ngày tốt lành 😊",
+        "Cảm ơn bạn đã ghé thăm hMADE! Hẹn gặp lại! 👋"
+      ]
+    },
+    {
+      "tag": "hoi_gia",
+      "patterns": [
+        "giá bao nhiêu", "bao nhiêu tiền", "giá sản phẩm", "giá vòng tay", "giá túi", 
+        "giá ví", "giá {product}", "sản phẩm này bao nhiêu", "bao nhiêu một cái",
+        "giá của sản phẩm", "giá bao nhiêu vậy", "sản phẩm giá thế nào", "giá bao gồm ship chưa",
+        "giá sp này là bao nhiêu", "bao nhiêu tiền một món", "giá từng loại", "sản phẩm này giá",
+        "giá đồ handmade bao nhiêu", "báo giá sản phẩm", "giá món này thế nào", 
+        "giá của vòng tay", "giá túi xách bao nhiêu", "giá ví handmade", "giá sp cụ thể",
+        "giá này bao nhiêu tiền", "cho mình xin giá", "giá món này bao nhiêu"
+      ],
+      "responses": [
+        "Bạn muốn hỏi giá sản phẩm nào cụ thể? Mình sẽ báo giá ngay cho bạn nhé! 💰",
+        "Bạn cho mình biết tên sản phẩm bạn quan tâm, mình sẽ báo giá chi tiết ngay!"
+      ]
+    },
+    {
+      "tag": "hoi_con_hang",
+      "patterns": [
+        "còn hàng không", "sản phẩm còn không", "hết hàng chưa", "còn {product} không",
+        "hàng còn không shop", "sản phẩm này còn không", "còn món này không", "hàng còn sẵn không",
+        "sp này còn hàng không", "còn sản phẩm nào không", "món này còn không shop",
+        "còn hàng để đặt không", "hàng này còn bao nhiêu", "sản phẩm này còn sẵn không",
+        "shop còn món này không", "còn hàng loại này không", "món này còn hàng không",
+        "sp còn trong kho không", "còn sản phẩm này không shop", "hàng này còn không vậy",
+        "còn hàng để mua không", "món này có sẵn không", "sản phẩm này còn hàng không",
+        "shop còn hàng này không", "hàng này còn sẵn để đặt không"
+      ],
+      "responses": [
+        "Bạn cho mình biết tên sản phẩm, mình sẽ kiểm tra kho ngay nhé! 📦",
+        "Bạn muốn kiểm tra sản phẩm nào? Mình xem giúp bạn liền!"
+      ]
+    },
+    {
+      "tag": "hoi_mau_sac",
+      "patterns": [
+        "có màu nào", "màu gì", "có màu {color} không", "màu sắc sản phẩm", "có mấy màu",
+        "sản phẩm này có màu gì", "màu nào đẹp", "có màu xanh không", "màu sắc nào hot",
+        "sản phẩm có màu gì", "món này có màu nào", "có màu đỏ không", "màu gì đang có",
+        "sp có mấy màu", "màu nào sẵn có", "món này màu gì", "có màu đen không",
+        "sản phẩm này màu nào đẹp", "có màu trắng không", "màu gì hợp trend", 
+        "có màu hồng không", "màu sắc của sản phẩm", "sản phẩm này có màu gì shop",
+        "món này có màu nào hot", "có màu vàng không"
+      ],
+      "responses": [
+        "Bạn cho mình biết sản phẩm nào, mình sẽ liệt kê các màu có sẵn nhé! 🎨",
+        "Sản phẩm handmade thường có nhiều màu, bạn muốn xem màu nào?"
+      ]
+    },
+    {
+      "tag": "hoi_kich_thuoc",
+      "patterns": [
+        "size bao nhiêu", "kích thước", "có size nào", "size {size}", "kích cỡ sản phẩm",
+        "kích thước sản phẩm này", "có size lớn không", "size nhỏ nhất là gì", "kích cỡ nào có",
+        "sản phẩm này size thế nào", "có size S không", "size lớn nhất", "kích thước bao nhiêu",
+        "sp này có size gì", "size sản phẩm này", "có size M không", "kích cỡ sẵn có",
+        "món này size nào", "có size XL không", "kích thước sản phẩm thế nào", 
+        "size nhỏ có không", "có size lớn hơn không", "sản phẩm này có size gì shop",
+        "kích cỡ món này", "size nào hợp với mình"
+      ],
+      "responses": [
+        "Bạn cho mình biết tên sản phẩm, mình sẽ tư vấn size chi tiết! 📏",
+        "Sản phẩm nào bạn đang quan tâm? Mình sẽ gửi bảng size ngay!"
+      ]
+    },
+    {
+      "tag": "hoi_chat_lieu",
+      "patterns": [
+        "làm từ chất liệu gì", "chất liệu", "làm bằng gì", "chất liệu {product}", "vật liệu gì",
+        "sản phẩm này làm từ gì", "chất liệu của món này", "sp làm từ chất gì", "chất liệu sản phẩm",
+        "món này làm bằng gì", "chất liệu có tốt không", "làm từ vải không", "chất liệu thế nào",
+        "sp này chất liệu ra sao", "chất liệu có bền không", "làm bằng da không", "chất liệu sản phẩm này",
+        "món này chất gì", "chất liệu có an toàn không", "làm từ chất liệu nào shop",
+        "chất liệu món này thế nào", "sp này làm từ chất liệu gì", "chất liệu có dễ hỏng không",
+        "sản phẩm này làm bằng gì vậy", "chất liệu của hàng handmade"
+      ],
+      "responses": [
+        "Bạn cho mình biết sản phẩm nào, mình sẽ mô tả chất liệu cụ thể nhé! 🌿",
+        "Mỗi sản phẩm có chất liệu khác nhau, bạn đang quan tâm sản phẩm nào?"
+      ]
+    },
+    {
+      "tag": "hoi_xuat_xu",
+      "patterns": [
+        "handmade thật không", "làm ở đâu", "xuất xứ", "sản phẩm thủ công", "hàng Việt Nam không",
+        "sản phẩm này xuất xứ đâu", "làm tại Việt Nam không", "hàng thủ công không", "xuất xứ sản phẩm",
+        "sp này làm ở đâu", "có phải hàng Việt Nam không", "sản phẩm này từ đâu", "làm thủ công thật không",
+        "hàng handmade ở đâu", "xuất xứ của món này", "sp này có phải hàng Việt không", "làm tại đâu vậy",
+        "hàng này xuất xứ thế nào", "sản phẩm này có thủ công không", "xuất xứ của hàng handmade",
+        "làm ở Việt Nam hay nước ngoài", "sp này có phải handmade không", "hàng này làm ở đâu",
+        "xuất xứ món này là gì", "sản phẩm này có phải Việt Nam không"
+      ],
+      "responses": [
+        "Tất cả sản phẩm hMADE đều 100% handmade, làm thủ công tại Việt Nam bởi các nghệ nhân tâm huyết 🇻🇳",
+        "Đúng rồi bạn! Tất cả đều handmade thật, không phải hàng công nghiệp đâu nhé 🎨"
+      ]
+    },
+    {
+      "tag": "hoi_so_luong_toi_thieu",
+      "patterns": [
+        "mua tối thiểu bao nhiêu", "số lượng tối thiểu", "mua ít nhất mấy cái", "có mua 1 được không",
+        "tối thiểu mua bao nhiêu", "mua lẻ được không", "số lượng ít nhất là bao nhiêu", 
+        "mua một món được không", "có bắt buộc mua nhiều không", "tối thiểu mấy sản phẩm",
+        "mua 1 cái có được không", "số lượng tối thiểu để đặt", "mua ít được không shop",
+        "có phải mua số lượng lớn không", "mua bao nhiêu là ít nhất", "mua lẻ thế nào",
+        "số lượng tối thiểu bao nhiêu vậy", "mua 1 món thôi được không", "có giới hạn số lượng không",
+        "mua ít nhất bao nhiêu sản phẩm", "có mua lẻ được không", "tối thiểu đặt bao nhiêu",
+        "mua một cái thôi được không", "số lượng ít nhất để mua", "mua bao nhiêu thì được"
+      ],
+      "responses": [
+        "Bạn có thể mua từ 1 sản phẩm bạn nhé! Shop không quy định số lượng tối thiểu 😊",
+        "Mua 1 cái cũng được nha bạn, shop luôn sẵn sàng phục vụ!"
+      ]
+    },
+    {
+      "tag": "hoi_mau_moi",
+      "patterns": [
+        "có hàng mới không", "sản phẩm mới", "mẫu mới", "hàng mới về", "update mới",
+        "có mẫu mới không", "sp mới nào hot", "mẫu nào mới ra", "hàng mới có chưa",
+        "có sản phẩm mới không", "mẫu mới nhất", "hàng mới update chưa", "sp mới ra mắt",
+        "có mẫu gì mới không", "hàng mới về chưa shop", "mẫu mới có gì", "sản phẩm mới nhất",
+        "có hàng mới nào không", "mẫu mới ra mắt chưa", "sp mới của shop", 
+        "hàng mới có gì hot", "có mẫu mới nào đẹp không", "update mẫu mới chưa", 
+        "sản phẩm mới ra sao", "mẫu mới có sẵn không"
+      ],
+      "responses": [
+        "Shop vừa cập nhật nhiều mẫu mới siêu xinh! 🔥 Bạn muốn xem loại sản phẩm nào?",
+        "Hàng mới về liên tục bạn nhé! Mình gợi ý cho bạn mẫu hot nhất luôn?"
+      ]
+    },
+    {
+      "tag": "hoi_ban_chay",
+      "patterns": [
+        "sản phẩm nào bán chạy", "best seller", "bán chạy nhất", "mua nhiều nhất",
+        "sản phẩm hot nhất", "món nào bán chạy", "sp được mua nhiều", "hàng nào hot",
+        "sản phẩm nào đang hot", "món nào được ưa chuộng", "sp bán chạy là gì",
+        "sản phẩm nào nổi bật", "hàng nào được mua nhiều", "món nào hot nhất",
+        "sản phẩm nào phổ biến", "best seller của shop", "sp nào bán tốt nhất",
+        "hàng nào đang hot", "sản phẩm nào nhiều người mua", "món nào được yêu thích",
+        "sp nào đang bán chạy", "hàng nào nổi bật nhất", "sản phẩm nào được ưa thích",
+        "món nào bán chạy nhất shop", "hàng nào được săn đón"
+      ],
+      "responses": [
+        "Hiện tại vòng tay và túi xách handmade đang bán rất chạy! Bạn muốn xem không? 🔥",
+        "Dreamcatcher và phụ kiện tóc cũng được yêu thích lắm bạn nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_goi_y_qua",
+      "patterns": [
+        "tặng quà gì", "gợi ý quà", "quà cho {occasion}", "quà sinh nhật", "quà valentine",
+        "quà 8/3", "gợi ý quà tặng", "quà tặng ý nghĩa", "tặng quà dịp nào", "quà cho bạn gái",
+        "quà tặng sinh nhật", "gợi ý quà valentine", "quà tặng 20/10", "quà cho bạn trai",
+        "quà tặng đẹp", "gợi ý quà sinh nhật", "quà tặng handmade", "quà cho dịp đặc biệt",
+        "quà tặng cho mẹ", "gợi ý quà 8/3", "quà tặng bạn bè", "quà tặng ý nghĩa shop",
+        "gợi ý quà tặng cho người yêu", "quà tặng cho dịp lễ", "quà tặng nào đẹp"
+      ],
+      "responses": [
+        "Bạn muốn tặng quà cho dịp gì và đối tượng nào? Mình sẽ gợi ý ngay! 🎁",
+        "Shop có nhiều set quà handmade ý nghĩa cho sinh nhật, Valentine, 8/3... Bạn cần tư vấn chi tiết không?"
+      ]
+    },
+    {
+      "tag": "hoi_combo",
+      "patterns": [
+        "có combo không", "mua combo", "set quà tặng", "combo sản phẩm", "có set nào không",
+        "combo nào đẹp", "set quà có không", "combo giá tốt", "set sản phẩm nào hot",
+        "có combo quà tặng không", "combo cho dịp lễ", "set quà tặng giá bao nhiêu",
+        "combo nào đang có", "set quà handmade", "combo sản phẩm thế nào", 
+        "có set quà tặng không", "combo giá rẻ không", "set quà nào đẹp", 
+        "combo sản phẩm có sẵn không", "set quà tặng cho sinh nhật", "combo nào hot nhất",
+        "set quà tặng có gì", "combo cho valentine", "set quà nào ý nghĩa", "combo sản phẩm đẹp"
+      ],
+      "responses": [
+        "Có nhiều combo quà tặng giá ưu đãi bạn nhé! 🎉 Bạn muốn xem combo nào?",
+        "Shop có combo vòng tay + nhẫn, combo túi + ví... rất phù hợp làm quà!"
+      ]
+    },
+    {
+      "tag": "hoi_giam_gia_so_luong",
+      "patterns": [
+        "mua nhiều giảm giá không", "giảm giá theo số lượng", "mua sỉ có rẻ hơn không",
+        "mua nhiều có ưu đãi không", "giảm giá khi mua số lượng lớn", "mua nhiều được giảm không",
+        "giá sỉ thế nào", "mua số lượng lớn giá ra sao", "có discount khi mua nhiều không",
+        "mua nhiều có sale không", "giảm giá cho đơn lớn", "mua số lượng nhiều giảm giá",
+        "mua nhiều có rẻ hơn không", "giá khi mua nhiều", "mua sỉ giảm bao nhiêu",
+        "mua số lượng lớn thế nào", "có ưu đãi mua nhiều không", "giảm giá đơn hàng lớn",
+        "mua nhiều sản phẩm có giảm không", "giá sỉ cho đơn lớn", "mua bao nhiêu thì được giảm",
+        "discount khi mua số lượng lớn", "mua nhiều được ưu đãi gì", "giảm giá cho đơn sỉ"
+      ],
+      "responses": [
+        "Có giảm giá khi mua số lượng lớn bạn nhé! Bạn cần mua bao nhiêu để mình báo giá?",
+        "Mua từ 5 sản phẩm trở lên có giá sỉ ưu đãi đó bạn!"
+      ]
+    },
+    {
+      "tag": "hoi_bao_quan",
+      "patterns": [
+        "cách bảo quản", "giữ gìn thế nào", "bảo quản sản phẩm", "làm sao để bền",
+        "bảo quản đồ handmade", "cách giữ sản phẩm", "bảo quản thế nào", "làm sao để sản phẩm bền",
+        "giữ sản phẩm như thế nào", "bảo quản sp handmade", "cách bảo quản vòng tay",
+        "làm sao để không hỏng", "bảo quản túi xách handmade", "cách giữ đồ bền lâu",
+        "bảo quản sản phẩm ra sao", "giữ gìn sp thế nào", "cách bảo quản ví handmade",
+        "làm sao để sp không hỏng", "bảo quản món này thế nào", "cách giữ sản phẩm đẹp",
+        "bảo quản đồ thế nào shop", "giữ gìn sản phẩm handmade", "cách bảo quản sp này",
+        "làm sao để đồ bền lâu", "bảo quản sản phẩm handmade thế nào"
+      ],
+      "responses": [
+        "Bạn cho mình biết sản phẩm nào, mình sẽ hướng dẫn cách bảo quản cụ thể nhé! 🌸",
+        "Sản phẩm handmade cần bảo quản cẩn thận. Mình sẽ gửi hướng dẫn chi tiết cho bạn!"
+      ]
+    },
+    {
+      "tag": "hoi_san_pham_tuong_tu",
+      "patterns": [
+        "có sản phẩm tương tự không", "mẫu khác", "kiểu khác", "tương tự như này",
+        "có món nào giống thế không", "sản phẩm giống vậy", "mẫu tương tự", "sp nào giống này",
+        "có hàng tương tự không", "món nào giống sản phẩm này", "kiểu khác của sp này",
+        "có mẫu nào tương tự không", "sản phẩm tương tự thế nào", "món nào giống vậy",
+        "sp giống món này", "có kiểu nào tương tự không", "sản phẩm nào giống thế",
+        "mẫu nào gần giống", "có món nào tương tự sp này", "kiểu tương tự sản phẩm",
+        "có sp nào giống không", "mẫu nào giống món này", "sản phẩm nào tương tự vậy",
+        "có kiểu nào giống không", "món nào tương tự hàng này"
+      ],
+      "responses": [
+        "Có nhiều mẫu tương tự bạn nhé! Bạn muốn xem thêm không? 😊",
+        "Mình gợi ý thêm vài mẫu khác cho bạn xem nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_co_san",
+      "patterns": [
+        "có sẵn không", "có ngay không", "đặt xong bao lâu có", "có hàng sẵn không",
+        "sản phẩm này có sẵn không", "hàng có sẵn không shop", "sp này có ngay không",
+        "món này có sẵn không", "có hàng sẵn để ship không", "sản phẩm có sẵn chưa",
+        "hàng này có ngay không", "sp có sẵn để mua không", "món này có hàng sẵn không",
+        "có sẵn để đặt không", "sản phẩm này có sẵn hàng không", "hàng có sẵn giao ngay không",
+        "sp này có sẵn trong kho không", "món này có hàng ngay không", "có sẵn để ship liền không",
+        "sản phẩm này có sẵn không shop", "hàng này có sẵn để đặt không", "sp có sẵn giao ngay không",
+        "món này có sẵn để mua không", "có hàng sẵn trong kho không", "sản phẩm này có ngay không"
+      ],
+      "responses": [
+        "Bạn cho mình biết sản phẩm nào, mình kiểm tra xem có sẵn không nhé! 📦",
+        "Một số sản phẩm có sẵn, một số cần làm mới. Bạn muốn sản phẩm nào?"
+      ]
+    },
+    {
+      "tag": "hoi_gia_chung",
+      "patterns": [
+        "giá dao động bao nhiêu", "tầm giá", "giá từ bao nhiêu", "giá khoảng mấy",
+        "giá chung của sản phẩm", "tầm giá sản phẩm", "giá sp dao động thế nào",
+        "giá trung bình bao nhiêu", "giá sản phẩm khoảng bao nhiêu", "tầm giá đồ handmade",
+        "giá chung là bao nhiêu", "sp giá từ đâu đến đâu", "giá sản phẩm thế nào",
+        "tầm giá của hàng handmade", "giá dao động của sp", "giá trung bình của món này",
+        "giá sản phẩm từ bao nhiêu", "tầm giá sp handmade", "giá chung của shop",
+        "giá đồ handmade bao nhiêu", "tầm giá của sản phẩm này", "giá sp từ bao nhiêu đến bao nhiêu",
+        "giá trung bình của hàng", "giá sản phẩm dao động ra sao", "tầm giá chung của shop"
+      ],
+      "responses": [
+        "Giá sản phẩm handmade dao động từ 50k đến 500k tùy loại bạn nhé! Bạn quan tâm loại nào? 💰"
+      ]
+    },
+    {
+      "tag": "hoi_khuyen_mai",
+      "patterns": [
+        "có khuyến mãi không", "có sale không", "giảm giá không", "ưu đãi gì",
+        "có chương trình giảm giá không", "shop có sale gì không", "khuyến mãi nào hot",
+        "có ưu đãi gì không", "shop có chương trình gì", "giảm giá sản phẩm nào",
+        "có sale sản phẩm không", "khuyến mãi đang có gì", "có giảm giá không shop",
+        "ưu đãi nào đang chạy", "shop có chương trình khuyến mãi không", "có sale gì hot không",
+        "khuyến mãi sản phẩm nào", "có ưu đãi đặc biệt không", "shop có giảm giá không",
+        "có chương trình sale không", "khuyến mãi nào mới", "có sale đồ handmade không",
+        "ưu đãi hiện tại là gì", "có giảm giá cho sản phẩm này không", "shop có chương trình gì hot"
+      ],
+      "responses": [
+        "Hiện tại shop đang có khuyến mãi giảm 10-20% cho một số sản phẩm! 🎉 Bạn muốn xem không?",
+        "Shop thường có khuyến mãi hàng tháng, bạn theo dõi fanpage để cập nhật nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_ma_giam_gia",
+      "patterns": [
+        "có mã giảm giá không", "voucher", "mã khuyến mãi", "discount code",
+        "có code giảm giá không", "mã giảm giá nào", "voucher của shop", "code khuyến mãi",
+        "có mã sale không", "mã giảm giá đang có", "voucher giảm giá", "code giảm bao nhiêu",
+        "mã khuyến mãi nào hot", "có code sale không", "voucher hiện tại", 
+        "mã giảm giá shop có không", "code khuyến mãi nào dùng được", "có voucher giảm giá không",
+        "mã sale nào đang có", "discount code của shop", "có mã giảm giá mới không",
+        "voucher nào đang dùng được", "mã khuyến mãi của shop", "code giảm giá hiện tại",
+        "có mã nào giảm giá không"
+      ],
+      "responses": [
+        "Bạn có thể nhập mã 'HMADE10' để được giảm 10% đơn hàng nhé! 🎁",
+        "Shop sẽ gửi mã giảm giá qua fanpage hoặc email cho khách hàng thân thiết!"
+      ]
+    },
+    {
+      "tag": "hoi_freeship",
+      "patterns": [
+        "có freeship không", "miễn phí vận chuyển", "ship miễn phí", "điều kiện freeship",
+        "có miễn phí ship không", "freeship khi nào", "miễn phí giao hàng không",
+        "ship miễn phí thế nào", "điều kiện để freeship", "có miễn phí vận chuyển không",
+        "freeship đơn bao nhiêu", "miễn phí ship khi nào", "có ship free không",
+        "điều kiện miễn phí ship", "freeship cho đơn hàng nào", "miễn phí giao hàng thế nào",
+        "có freeship toàn quốc không", "ship miễn phí đơn bao nhiêu", "freeship được không",
+        "miễn phí vận chuyển cho đơn nào", "có ship free cho đơn lớn không",
+        "điều kiện để được ship miễn phí", "freeship có áp dụng không", "miễn phí ship ra sao",
+        "có miễn phí giao hàng cho tỉnh không"
+      ],
+      "responses": [
+        "Đơn hàng từ 500k được freeship toàn quốc bạn nhé! 🚚",
+        "Freeship cho đơn từ 500k. Bạn cần thêm sản phẩm để được miễn phí ship không?"
+      ]
+    },
+    {
+      "tag": "hoi_tra_gop",
+      "patterns": [
+        "có trả góp không", "trả góp 0%", "mua trả góp được không", "có hỗ trợ trả góp không",
+        "trả góp thế nào", "mua trả góp ra sao", "có trả góp lãi suất 0% không",
+        "trả góp được không shop", "mua trả góp có được không", "trả góp sản phẩm nào",
+        "có chương trình trả góp không", "trả góp như thế nào", "mua trả góp đơn giản không",
+        "có hỗ trợ trả góp 0% không", "trả góp sản phẩm handmade", "mua trả góp được không vậy",
+        "trả góp có lãi suất không", "có trả góp cho đơn lớn không", "mua trả góp thế nào shop",
+        "trả góp có áp dụng không", "có trả góp cho sản phẩm này không", "trả góp bao lâu",
+        "mua trả góp ở shop thế nào", "có chương trình trả góp nào không", "trả góp đơn hàng ra sao"
+      ],
+      "responses": [
+        "Hiện tại shop chưa hỗ trợ trả góp bạn nhé, nhưng bạn có thể thanh toán qua Momo hoặc ngân hàng! 💳"
+      ]
+    },
+    {
+      "tag": "hoi_gia_si",
+      "patterns": [
+        "giá sỉ", "mua sỉ bao nhiêu", "có bán sỉ không", "giá buôn", "giá sỉ thế nào",
+        "mua sỉ được không", "giá sỉ sản phẩm", "bán sỉ không shop", "giá buôn bao nhiêu",
+        "mua số lượng lớn giá sỉ", "giá sỉ của sản phẩm", "có hỗ trợ bán sỉ không",
+        "giá sỉ cho đơn hàng lớn", "mua sỉ ra sao", "giá buôn sản phẩm thế nào",
+        "có giá sỉ cho sp này không", "mua sỉ bao nhiêu tiền", "giá sỉ của shop",
+        "bán sỉ thế nào", "giá sỉ cho đơn hàng bao nhiêu", "mua sỉ có rẻ hơn không",
+        "giá buôn của sản phẩm này", "có bán sỉ cho sp handmade không", "giá sỉ bao nhiêu vậy",
+        "mua sỉ được giá thế nào"
+      ],
+      "responses": [
+        "Shop có bán sỉ cho đơn từ 10 sản phẩm trở lên! Bạn cần báo giá sỉ không? 📦"
+      ]
+    },
+    {
+      "tag": "hoi_phi_ship",
+      "patterns": [
+        "phí ship bao nhiêu", "ship bao nhiêu tiền", "phí vận chuyển", "tính phí giao hàng",
+        "phí giao hàng bao nhiêu", "ship giá bao nhiêu", "phí ship thế nào", "giao hàng bao nhiêu tiền",
+        "phí vận chuyển là bao nhiêu", "ship bao nhiêu vậy", "phí giao hàng thế nào",
+        "tính phí ship ra sao", "phí ship đơn hàng", "ship giá thế nào", "phí vận chuyển bao nhiêu tiền",
+        "phí giao hàng có đắt không", "ship bao nhiêu cho đơn này", "phí ship tính thế nào",
+        "giao hàng giá bao nhiêu", "phí ship cho tỉnh xa", "phí vận chuyển đơn hàng bao nhiêu",
+        "ship bao nhiêu tiền shop", "phí giao hàng ra sao", "tính phí ship thế nào shop",
+        "phí ship đơn này bao nhiêu"
+      ],
+      "responses": [
+        "Phí ship dao động 15k-30k tùy địa chỉ bạn nhé. Đơn từ 500k được freeship! 🚚",
+        "Bạn cho mình biết địa chỉ, mình tính phí ship chính xác nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_thoi_gian_giao",
+      "patterns": [
+        "bao lâu nhận được hàng", "giao hàng mấy ngày", "thời gian ship", "khi nào nhận được",
+        "thời gian giao hàng", "mấy ngày nhận được hàng", "ship bao lâu", "giao hàng bao lâu",
+        "hàng đến trong bao lâu", "thời gian nhận hàng", "ship mất bao lâu", "khi nào hàng đến",
+        "giao hàng trong mấy ngày", "bao lâu thì hàng đến", "thời gian ship thế nào",
+        "hàng giao bao lâu thì nhận", "ship hàng bao nhiêu ngày", "thời gian giao hàng ra sao",
+        "mấy ngày thì nhận được", "hàng đến trong bao nhiêu ngày", "giao hàng mất bao lâu",
+        "khi nào mình nhận được hàng", "ship hàng trong bao lâu", "thời gian giao hàng thế nào",
+        "bao lâu thì mình nhận được"
+      ],
+      "responses": [
+        "Thời gian giao hàng 2-5 ngày tùy địa chỉ bạn nhé! 📬",
+        "Nội thành 1-2 ngày, ngoại thành và tỉnh 3-5 ngày bạn!"
+      ]
+    },
+    {
+      "tag": "hoi_ship_tinh_xa",
+      "patterns": [
+        "ship tỉnh xa không", "giao hàng toàn quốc không", "có giao tỉnh không",
+        "ship ra tỉnh được không", "giao hàng tỉnh xa", "có ship tỉnh xa không",
+        "giao hàng toàn quốc thế nào", "ship tỉnh có được không", "có giao hàng tỉnh xa không",
+        "giao hàng ra tỉnh được không", "ship tỉnh xa thế nào", "có giao toàn quốc không",
+        "giao hàng tỉnh xa ra sao", "ship ra tỉnh bao nhiêu tiền", "có ship toàn quốc không",
+        "giao hàng tỉnh xa có không", "ship tỉnh xa mất bao lâu", "có giao hàng ra tỉnh không",
+        "giao hàng toàn quốc ra sao", "ship tỉnh có mất thêm phí không", "có giao hàng tỉnh xa không shop",
+        "ship tỉnh xa có hỗ trợ không", "giao hàng toàn quốc có được không", "ship ra tỉnh có lâu không",
+        "có giao hàng đến tỉnh xa không"
+      ],
+      "responses": [
+        "Shop giao hàng toàn quốc bạn nhé! 📦 Bạn ở tỉnh nào?"
+      ]
+    },
+    {
+      "tag": "hoi_ship_quoc_te",
+      "patterns": [
+        "có ship quốc tế không", "giao hàng ra nước ngoài", "ship abroad", 
+        "có giao hàng quốc tế không", "ship ra nước ngoài được không", "giao hàng quốc tế thế nào",
+        "có ship đi nước ngoài không", "ship quốc tế có không", "giao hàng ra nước ngoài ra sao",
+        "có hỗ trợ ship quốc tế không", "ship abroad được không", "giao hàng quốc tế có không",
+        "ship ra nước ngoài thế nào", "có giao hàng đi nước ngoài không", "ship quốc tế bao nhiêu tiền",
+        "giao hàng quốc tế ra sao", "có ship đi quốc tế không", "ship ra nước ngoài có được không",
+        "giao hàng quốc tế mất bao lâu", "có hỗ trợ giao hàng quốc tế không", "ship quốc tế thế nào",
+        "có giao hàng ra nước ngoài không shop", "ship đi nước ngoài có không", "giao hàng quốc tế có hỗ trợ không",
+        "có ship ra nước ngoài không vậy"
+      ],
+      "responses": [
+        "Hiện tại shop chưa hỗ trợ ship quốc tế bạn nhé, chỉ giao trong nước thôi! 🇻🇳"
+      ]
+    },
+    {
+      "tag": "hoi_don_vi_van_chuyen",
+      "patterns": [
+        "đơn vị vận chuyển nào", "ship bằng hãng gì", "GHN hay J&T", "giao qua đơn vị nào",
+        "hãng ship nào", "đơn vị giao hàng là gì", "ship qua hãng nào", "giao hàng bằng gì",
+        "đơn vị vận chuyển của shop", "hãng giao hàng nào", "shop ship qua đâu", 
+        "giao hàng qua đơn vị nào", "ship bằng GHN không", "hãng vận chuyển là gì",
+        "shop dùng hãng ship nào", "giao hàng qua Viettel Post không", "đơn vị ship của shop",
+        "hãng nào giao hàng", "shop giao qua hãng gì", "đơn vị vận chuyển nào shop dùng",
+        "ship qua J&T hay GHN", "giao hàng qua đơn vị nào shop", "hãng ship của shop là gì",
+        "shop giao hàng bằng hãng nào", "đơn vị vận chuyển nào tốt nhất"
+      ],
+      "responses": [
+        "Shop dùng GHN, J&T hoặc Viettel Post tùy địa chỉ bạn nhé! 🚚"
+      ]
+    },
+    {
+      "tag": "hoi_theo_doi_don",
+      "patterns": [
+        "theo dõi đơn hàng thế nào", "tracking", "kiểm tra đơn", "xem đơn hàng ở đâu",
+        "theo dõi đơn hàng ra sao", "kiểm tra đơn hàng thế nào", "tracking đơn hàng",
+        "xem đơn hàng của mình", "theo dõi hàng thế nào", "kiểm tra đơn hàng ra sao",
+        "xem trạng thái đơn hàng", "tracking đơn hàng ở đâu", "theo dõi đơn hàng shop",
+        "kiểm tra hàng đã ship chưa", "xem đơn hàng thế nào", "theo dõi đơn hàng được không",
+        "tracking đơn hàng ra sao", "xem đơn hàng của mình ở đâu", "kiểm tra trạng thái đơn",
+        "theo dõi đơn hàng shop thế nào", "xem đơn hàng có ship chưa", "tracking hàng shop",
+        "kiểm tra đơn hàng shop", "theo dõi trạng thái đơn hàng", "xem đơn hàng đang ở đâu"
+      ],
+      "responses": [
+        "Sau khi đặt hàng, shop sẽ gửi mã tracking để bạn theo dõi nhé! 📦"
+      ]
+    },
+    {
+      "tag": "hoi_cod",
+      "patterns": [
+        "có COD không", "thanh toán khi nhận hàng", "nhận hàng trả tiền", 
+        "có hỗ trợ COD không", "COD được không", "thanh toán COD thế nào",
+        "có nhận hàng trả tiền không", "COD có không shop", "thanh toán khi nhận được không",
+        "có hỗ trợ nhận hàng trả tiền không", "COD áp dụng không", "thanh toán COD ra sao",
+        "có COD cho đơn hàng không", "nhận hàng trả tiền được không", "COD có sẵn không",
+        "thanh toán khi nhận hàng thế nào", "có hỗ trợ COD toàn quốc không", "COD có được không",
+        "nhận hàng trả tiền ra sao", "có thanh toán COD không shop", "COD cho đơn hàng thế nào",
+        "có nhận hàng rồi trả tiền không", "thanh toán COD có hỗ trợ không", "COD có áp dụng không shop",
+        "có COD cho tỉnh xa không"
+      ],
+      "responses": [
+        "Có hỗ trợ COD bạn nhé! Bạn nhận hàng kiểm tra rồi mới thanh toán 🚚"
+      ]
+    },
+    {
+      "tag": "hoi_thanh_toan_momo",
+      "patterns": [
+        "thanh toán momo", "có momo không", "ví momo được không", "thanh toán qua momo",
+        "có hỗ trợ momo không", "momo thanh toán được không", "thanh toán momo thế nào",
+        "có dùng momo được không", "thanh toán bằng momo", "momo có hỗ trợ không",
+        "thanh toán qua ví momo", "có momo để thanh toán không", "thanh toán momo ra sao",
+        "dùng momo được không shop", "thanh toán bằng ví momo", "có hỗ trợ thanh toán momo không",
+        "momo thanh toán thế nào", "có dùng ví momo được không", "thanh toán qua momo được không",
+        "momo có áp dụng không", "thanh toán bằng momo ra sao", "có hỗ trợ momo để thanh toán không",
+        "thanh toán momo có nhanh không", "có dùng momo cho đơn hàng không", "momo thanh toán được không shop"
+      ],
+      "responses": [
+        "Có hỗ trợ thanh toán qua Momo bạn nhé! 📱 Rất nhanh và tiện lợi!"
+      ]
+    },
+    {
+      "tag": "hoi_thanh_toan_ngan_hang",
+      "patterns": [
+        "chuyển khoản ngân hàng", "thanh toán online", "số tài khoản", "STK",
+        "thanh toán qua ngân hàng", "chuyển khoản được không", "số tài khoản shop",
+        "thanh toán bằng chuyển khoản", "có chuyển khoản không", "STK của shop",
+        "thanh toán online thế nào", "chuyển khoản ngân hàng ra sao", "số tài khoản để chuyển khoản",
+        "thanh toán qua ngân hàng được không", "có hỗ trợ chuyển khoản không", "STK shop là gì",
+        "chuyển khoản thế nào", "thanh toán bằng ngân hàng", "số tài khoản thanh toán",
+        "có chuyển khoản ngân hàng không", "thanh toán online ra sao", "STK để thanh toán",
+        "chuyển khoản ngân hàng có không", "thanh toán qua ngân hàng thế nào", "số tài khoản shop thế nào"
+      ],
+      "responses": [
+        "Bạn có thể chuyển khoản qua ngân hàng, shop sẽ gửi STK sau khi xác nhận đơn nhé! 💳"
+      ]
+    },
+    {
+      "tag": "hoi_doi_dia_chi",
+      "patterns": [
+        "đổi địa chỉ giao hàng", "sửa địa chỉ", "thay đổi địa chỉ", "giao đến chỗ khác",
+        "đổi địa chỉ ship", "sửa địa chỉ giao hàng", "thay đổi địa chỉ giao", 
+        "giao hàng chỗ khác được không", "đổi địa chỉ đơn hàng", "sửa địa chỉ ship",
+        "thay đổi địa chỉ nhận hàng", "giao đến địa chỉ mới", "đổi địa chỉ giao hàng thế nào",
+        "sửa địa chỉ nhận hàng", "thay đổi địa chỉ ship ra sao", "giao hàng đến chỗ khác",
+        "đổi địa chỉ cho đơn hàng", "sửa địa chỉ giao hàng ra sao", "thay đổi địa chỉ nhận",
+        "giao hàng đến địa chỉ khác được không", "đổi địa chỉ giao hàng shop", 
+        "sửa địa chỉ cho đơn hàng", "thay đổi địa chỉ giao hàng thế nào", 
+        "giao đến địa chỉ mới được không", "đổi địa chỉ nhận hàng ra sao"
+      ],
+      "responses": [
+        "Bạn cho mình biết địa chỉ mới, mình cập nhật ngay cho bạn nhé! 📍"
+      ]
+    },
+    {
+      "tag": "dat_hang",
+      "patterns": [
+        "đặt hàng", "mua {product}", "order", "tôi muốn mua", "cho vào giỏ",
+        "đặt sản phẩm", "mua hàng", "order sản phẩm", "tôi muốn đặt hàng",
+        "đặt món này", "mua sản phẩm này", "order món này", "tôi muốn mua món này",
+        "đặt hàng thế nào", "mua hàng ra sao", "order sản phẩm thế nào", 
+        "tôi muốn đặt sản phẩm", "đặt món này được không", "mua sp này", 
+        "order hàng shop", "tôi muốn mua hàng shop", "đặt sản phẩm này ra sao",
+        "mua món này thế nào", "order món này được không", "tôi muốn đặt món này"
+      ],
+      "responses": [
+        "Bạn muốn đặt sản phẩm nào? Cho mình biết tên, số lượng và địa chỉ nhé! 🛒",
+        "Bạn đặt hàng qua chatbot hoặc inbox fanpage đều được nhé!"
+      ]
+    },
+    {
+      "tag": "them_gio_hang",
+      "patterns": [
+        "thêm vào giỏ", "add to cart", "cho vào giỏ hàng", "thêm sản phẩm vào giỏ",
+        "add món này vào giỏ", "cho sp vào giỏ", "thêm vào giỏ hàng được không",
+        "add to cart món này", "cho vào giỏ được không", "thêm sản phẩm này vào giỏ",
+        "add sp vào giỏ hàng", "cho món này vào giỏ", "thêm vào giỏ hàng thế nào",
+        "add to cart ra sao", "cho sản phẩm vào giỏ hàng", "thêm món này vào giỏ được không",
+        "add sản phẩm này vào giỏ", "cho sp này vào giỏ hàng", "thêm vào giỏ hàng shop",
+        "add món này vào cart", "cho sản phẩm này vào giỏ", "thêm sp này vào giỏ hàng",
+        "add to cart sản phẩm này", "cho vào giỏ hàng shop", "thêm món này vào cart"
+      ],
+      "responses": [
+        "Đã thêm vào giỏ! Bạn muốn tiếp tục mua sắm hay thanh toán luôn? 🛒"
+      ]
+    },
+    {
+      "tag": "xoa_gio_hang",
+      "patterns": [
+        "xóa khỏi giỏ", "bỏ sản phẩm", "xóa giỏ hàng", "remove", "xóa món này khỏi giỏ",
+        "bỏ sp khỏi giỏ", "xóa sản phẩm khỏi giỏ", "remove món này", "xóa khỏi giỏ hàng",
+        "bỏ sản phẩm này khỏi giỏ", "xóa món khỏi cart", "remove sp khỏi giỏ", 
+        "xóa sản phẩm này khỏi giỏ", "bỏ món này ra khỏi giỏ", "xóa sp khỏi giỏ hàng",
+        "remove sản phẩm này", "xóa món này khỏi giỏ hàng", "bỏ sp này khỏi cart",
+        "xóa sản phẩm ra khỏi giỏ", "remove món này khỏi giỏ hàng", "xóa khỏi cart",
+        "bỏ sản phẩm này ra khỏi giỏ", "xóa món này ra khỏi giỏ", "remove sp này khỏi giỏ",
+        "xóa sản phẩm này ra khỏi cart"
+      ],
+      "responses": [
+        "Đã xóa khỏi giỏ! Bạn cần thêm sản phẩm khác không? 🗑️"
+      ]
+    },
+    {
+      "tag": "xem_gio_hang",
+      "patterns": [
+        "xem giỏ hàng", "giỏ hàng của tôi", "có gì trong giỏ", "view cart",
+        "xem giỏ hàng của mình", "giỏ hàng đang có gì", "xem cart", "kiểm tra giỏ hàng",
+        "giỏ hàng có gì", "xem sản phẩm trong giỏ", "view giỏ hàng", "giỏ hàng của tôi thế nào",
+        "xem giỏ hàng ra sao", "kiểm tra cart", "xem sản phẩm trong giỏ hàng", 
+        "giỏ hàng đang có những gì", "xem giỏ hàng shop", "kiểm tra giỏ hàng của mình",
+        "xem cart của tôi", "giỏ hàng có gì shop", "xem sản phẩm trong cart",
+        "kiểm tra giỏ hàng thế nào", "xem giỏ hàng của tôi ra sao", "giỏ hàng hiện tại thế nào",
+        "xem cart shop"
+      ],
+      "responses": [
+        "Giỏ hàng của bạn đang có: [danh sách sản phẩm]. Bạn muốn thanh toán không? 🛒"
+      ]
+    },
+    {
+      "tag": "sua_so_luong",
+      "patterns": [
+        "đổi số lượng", "sửa số lượng", "thêm bớt", "tăng giảm số lượng",
+        "sửa số lượng sản phẩm", "đổi số lượng sp", "thêm số lượng", "giảm số lượng",
+        "sửa số lượng trong giỏ", "đổi số lượng món này", "tăng số lượng sản phẩm",
+        "giảm số lượng sp", "sửa số lượng hàng", "đổi số lượng trong giỏ hàng",
+        "thêm bớt số lượng", "tăng số lượng món này", "giảm số lượng sản phẩm này",
+        "sửa số lượng sp trong giỏ", "đổi số lượng hàng trong giỏ", "tăng giảm số lượng sp",
+        "sửa số lượng món này", "đổi số lượng sản phẩm này", "thêm số lượng trong giỏ",
+        "giảm số lượng trong giỏ", "sửa số lượng hàng trong cart"
+      ],
+      "responses": [
+        "Bạn muốn thay đổi số lượng sản phẩm nào? Cho mình biết nhé! 🔢"
+      ]
+    },
+    {
+      "tag": "xac_nhan_don",
+      "patterns": [
+        "xác nhận đơn hàng", "đặt hàng xong", "hoàn tất đơn", "checkout",
+        "xác nhận đơn", "hoàn tất đặt hàng", "xác nhận order", "checkout đơn hàng",
+        "đơn hàng xác nhận chưa", "hoàn tất đơn hàng thế nào", "xác nhận đơn hàng ra sao",
+        "checkout đơn hàng thế nào", "xác nhận đơn hàng shop", "hoàn tất order",
+        "xác nhận đơn hàng được không", "checkout đơn hàng shop", "đặt hàng xong chưa",
+        "xác nhận đơn hàng thế nào", "hoàn tất đơn hàng ra sao", "xác nhận order shop",
+        "checkout đơn hàng ra sao", "xác nhận đơn hàng xong chưa", "hoàn tất đơn hàng shop",
+        "xác nhận đơn hàng của mình", "checkout đơn hàng được không"
+      ],
+      "responses": [
+        "Đơn hàng đã được xác nhận! Shop sẽ liên hệ bạn sớm nhất nhé 📦"
+      ]
+    },
+    {
+      "tag": "huy_don",
+      "patterns": [
+        "hủy đơn hàng", "cancel order", "không mua nữa", "hủy đơn",
+        "hủy đơn hàng thế nào", "cancel đơn hàng", "hủy order", "không muốn mua nữa",
+        "hủy đơn hàng shop", "cancel đơn hàng ra sao", "hủy đơn hàng được không",
+        "không mua đơn này nữa", "hủy order shop", "hủy đơn hàng của mình",
+        "cancel đơn hàng thế nào", "hủy đơn hàng ra sao", "không mua đơn hàng nữa",
+        "hủy đơn hàng shop thế nào", "cancel order được không", "hủy đơn hàng của tôi",
+        "không muốn đặt hàng nữa", "hủy đơn hàng này", "cancel đơn hàng shop",
+        "hủy đơn hàng vừa đặt", "không mua đơn hàng này nữa"
+      ],
+      "responses": [
+        "Bạn muốn hủy đơn hàng nào? Mình sẽ xử lý ngay cho bạn! ❌"
+      ]
+    },
+    {
+      "tag": "hoi_chinh_sach_doi_tra",
+      "patterns": [
+        "chính sách đổi trả", "đổi trả thế nào", "có đổi trả không", "đổi trả ra sao",
+        "chính sách đổi hàng", "đổi trả được không", "chính sách trả hàng", 
+        "đổi trả sản phẩm thế nào", "có hỗ trợ đổi trả không", "đổi trả sp ra sao",
+        "chính sách đổi trả của shop", "đổi hàng được không", "trả hàng thế nào",
+        "có đổi trả sản phẩm không", "chính sách đổi trả ra sao", "đổi trả hàng thế nào",
+        "có hỗ trợ trả hàng không", "đổi trả sản phẩm shop", "chính sách đổi trả hàng",
+        "đổi trả sản phẩm được không", "chính sách trả hàng của shop", "đổi trả sp thế nào shop",
+        "có đổi trả được không shop", "đổi trả hàng ra sao shop", "chính sách đổi trả sản phẩm"
+      ],
+      "responses": [
+        "Shop hỗ trợ đổi trả trong 7 ngày nếu sản phẩm bị lỗi sản xuất bạn nhé! 🔄"
+      ]
+    },
+    {
+      "tag": "hoi_dieu_kien_doi_tra",
+      "patterns": [
+        "điều kiện đổi trả", "đổi trả khi nào", "đổi được không", "điều kiện trả hàng",
+        "đổi trả cần gì", "điều kiện để đổi hàng", "đổi trả sp thế nào", 
+        "điều kiện đổi trả ra sao", "khi nào được đổi trả", "đổi hàng cần điều kiện gì",
+        "điều kiện để trả hàng", "đổi trả được không shop", "điều kiện đổi sp",
+        "đổi trả cần điều kiện gì", "khi nào đổi hàng được", "điều kiện trả sp",
+        "đổi trả sản phẩm cần gì", "điều kiện đổi trả shop", "đổi hàng được không shop",
+        "điều kiện để đổi trả sản phẩm", "đổi trả sp cần gì shop", "khi nào thì đổi trả được",
+        "điều kiện đổi trả hàng shop", "đổi trả sản phẩm ra sao", "điều kiện đổi hàng shop"
+      ],
+      "responses": [
+        "Sản phẩm còn nguyên tem, chưa qua sử dụng và có lỗi từ nhà sản xuất thì đổi được bạn nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_bao_hanh",
+      "patterns": [
+        "có bảo hành không", "bảo hành bao lâu", "chính sách bảo hành", 
+        "sản phẩm có bảo hành không", "bảo hành thế nào", "có hỗ trợ bảo hành không",
+        "bảo hành sản phẩm ra sao", "sp có bảo hành không", "bảo hành bao lâu shop",
+        "chính sách bảo hành của shop", "bảo hành sản phẩm thế nào", "có bảo hành sp không",
+        "bảo hành hàng handmade", "bảo hành ra sao shop", "sp được bảo hành không",
+        "bảo hành sản phẩm bao lâu", "chính sách bảo hành ra sao", "bảo hành có không shop",
+        "có bảo hành cho sản phẩm không", "bảo hành sp handmade thế nào", 
+        "chính sách bảo hành sản phẩm", "bảo hành hàng shop ra sao", "sp có được bảo hành không",
+        "bảo hành cho sản phẩm này bao lâu", "có chính sách bảo hành không shop"
+      ],
+      "responses": [
+        "Một số sản phẩm được bảo hành 1-3 tháng bạn nhé! ✅"
+      ]
+    },
+    {
+      "tag": "hoi_doi_size_mau",
+      "patterns": [
+        "đổi size", "đổi màu", "đổi mẫu khác", "có đổi size không", "đổi màu được không",
+        "đổi size sản phẩm", "đổi màu sp", "có đổi mẫu không", "đổi size được không shop",
+        "đổi màu sản phẩm thế nào", "có đổi size sp không", "đổi mẫu sp được không",
+        "đổi size ra sao", "đổi màu sản phẩm ra sao", "có đổi màu được không shop",
+        "đổi size sản phẩm thế nào", "đổi mẫu khác được không", "có đổi size sp không shop",
+        "đổi màu sp được không shop", "đổi size màu ra sao", "có đổi mẫu sản phẩm không",
+        "đổi size màu được không shop", "đổi màu sản phẩm shop thế nào", "đổi size sp ra sao shop",
+        "có đổi size màu sản phẩm không"
+      ],
+      "responses": [
+        "Bạn có thể đổi size/màu nếu sản phẩm chưa qua sử dụng nhé! 🔄"
+      ]
+    },
+    {
+      "tag": "hoi_thu_tuc_doi_tra",
+      "patterns": [
+        "thủ tục đổi trả", "đổi trả như thế nào", "quy trình đổi", "thủ tục trả hàng",
+        "đổi trả ra sao shop", "quy trình đổi trả", "thủ tục đổi hàng", "đổi trả sp thế nào",
+        "quy trình trả hàng", "thủ tục đổi trả ra sao", "đổi trả hàng thế nào shop",
+        "quy trình đổi hàng ra sao", "thủ tục đổi trả sản phẩm", "đổi trả sản phẩm ra sao",
+        "quy trình đổi trả shop", "thủ tục trả sp", "đổi trả hàng như thế nào",
+        "quy trình đổi trả sản phẩm", "thủ tục đổi trả sp shop", "đổi trả thế nào shop",
+        "quy trình trả hàng shop", "thủ tục đổi hàng shop", "đổi trả sản phẩm thế nào shop",
+        "quy trình đổi trả ra sao shop", "thủ tục đổi trả hàng shop"
+      ],
+      "responses": [
+        "Bạn liên hệ shop, gửi lại sản phẩm, shop sẽ kiểm tra và đổi mới cho bạn trong 3-5 ngày! 📦"
+      ]
+    },
+    {
+      "tag": "hoi_thoi_gian_xu_ly",
+      "patterns": [
+        "đổi trả mất bao lâu", "xử lý đổi trả bao lâu", "thời gian đổi hàng",
+        "đổi trả bao lâu xong", "xử lý đổi hàng mất bao lâu", "thời gian xử lý đổi trả",
+        "đổi trả sp mất bao lâu", "xử lý trả hàng bao lâu", "thời gian đổi trả sản phẩm",
+        "đổi hàng bao lâu thì xong", "xử lý đổi trả thế nào", "thời gian xử lý trả hàng",
+        "đổi trả hàng mất bao lâu", "xử lý đổi trả sp bao lâu", "thời gian đổi trả ra sao",
+        "đổi hàng mất bao lâu shop", "xử lý đổi trả bao lâu shop", "thời gian xử lý đổi hàng shop",
+        "đổi trả sản phẩm bao lâu xong", "xử lý trả hàng mất bao lâu shop", 
+        "thời gian đổi trả sp shop", "đổi hàng bao lâu thì nhận được", "xử lý đổi trả ra sao shop",
+        "thời gian đổi trả hàng shop", "đổi trả mất bao lâu vậy shop"
+      ],
+      "responses": [
+        "Thời gian xử lý đổi trả khoảng 3-5 ngày làm việc bạn nhé! ⏱️"
+      ]
+    },
+    {
+      "tag": "hoi_chinh_sach_bao_mat",
+      "patterns": [
+        "chính sách bảo mật", "thông tin có an toàn không", "bảo mật dữ liệu",
+        "chính sách bảo mật thông tin", "thông tin cá nhân có an toàn không", 
+        "bảo mật thông tin thế nào", "chính sách bảo mật ra sao", "thông tin có được bảo mật không",
+        "bảo mật thông tin khách hàng", "chính sách bảo mật của shop", "thông tin an toàn không shop",
+        "bảo mật dữ liệu ra sao", "chính sách bảo mật thông tin khách hàng", 
+        "thông tin cá nhân có an toàn không shop", "bảo mật thông tin thế nào shop",
+        "chính sách bảo mật dữ liệu shop", "thông tin khách hàng có an toàn không",
+        "bảo mật thông tin ra sao shop", "chính sách bảo mật thông tin ra sao",
+        "thông tin cá nhân được bảo mật thế nào", "bảo mật dữ liệu khách hàng",
+        "chính sách bảo mật shop thế nào", "thông tin có được giữ an toàn không",
+        "bảo mật thông tin khách hàng ra sao", "chính sách bảo mật thông tin khách hàng shop"
+      ],
+      "responses": [
+        "Thông tin của bạn được bảo mật tuyệt đối, chỉ dùng để xử lý đơn hàng thôi bạn nhé! 🔒"
+      ]
+    },
+    {
+      "tag": "hoi_chinh_sach_thanh_toan",
+      "patterns": [
+        "chính sách thanh toán", "thanh toán thế nào", "hình thức thanh toán",
+        "cách thanh toán", "thanh toán ra sao", "chính sách thanh toán của shop",
+        "hình thức thanh toán nào", "thanh toán như thế nào", "cách thanh toán shop",
+        "thanh toán được không", "chính sách thanh toán ra sao", "hình thức thanh toán shop",
+        "thanh toán thế nào shop", "cách thanh toán đơn hàng", "thanh toán ra sao shop",
+        "chính sách thanh toán đơn hàng", "hình thức thanh toán của shop", 
+        "thanh toán đơn hàng thế nào", "cách thanh toán của shop", "thanh toán shop ra sao",
+        "hình thức thanh toán nào shop", "chính sách thanh toán shop thế nào",
+        "thanh toán đơn hàng ra sao shop", "cách thanh toán đơn hàng shop", "thanh toán có những cách nào"
+      ],
+      "responses": [
+        "Shop hỗ trợ COD, chuyển khoản, Momo bạn nhé! 💳"
+      ]
+    },
+    {
+      "tag": "hoi_chinh_sach_van_chuyen",
+      "patterns": [
+        "chính sách vận chuyển", "giao hàng như thế nào", "ship ra sao", "có ship toàn quốc không",
+        "chính sách giao hàng", "vận chuyển thế nào", "ship hàng ra sao", "giao hàng thế nào shop",
+        "chính sách vận chuyển của shop", "giao hàng ra sao", "ship hàng như thế nào",
+        "có giao hàng toàn quốc không shop", "chính sách ship hàng", "vận chuyển ra sao shop",
+        "giao hàng shop thế nào", "chính sách giao hàng shop", "ship hàng thế nào shop",
+        "vận chuyển đơn hàng ra sao", "chính sách vận chuyển shop thế nào", "giao hàng ra sao shop",
+        "ship hàng shop ra sao", "chính sách giao hàng của shop", "vận chuyển hàng thế nào shop",
+        "giao hàng toàn quốc ra sao shop", "chính sách ship hàng shop"
+      ],
+      "responses": [
+        "Shop giao hàng toàn quốc qua các đơn vị vận chuyển uy tín. 🚚",
+        "Bạn có thể chọn giao nhanh hoặc tiết kiệm, phí ship tùy khu vực nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_khach_hang_than_thiet",
+      "patterns": [
+        "khách hàng thân thiết", "có thẻ thành viên không", "chính sách khách hàng thân thiết",
+        "khách hàng thân thiết có gì", "thẻ thành viên shop", "chính sách khách hàng thân thiết ra sao",
+        "có chương trình khách hàng thân thiết không", "khách hàng thân thiết được gì",
+        "thẻ thành viên thế nào", "chính sách khách hàng thân thiết shop", "có ưu đãi cho khách quen không",
+        "khách hàng thân thiết ra sao", "thẻ thành viên của shop", "chính sách khách quen",
+        "có chương trình cho khách hàng thân thiết không", "khách hàng thân thiết có ưu đãi gì",
+        "thẻ thành viên shop ra sao", "chính sách khách hàng thân thiết thế nào shop",
+        "có ưu đãi khách hàng thân thiết không", "khách hàng thân thiết shop thế nào",
+        "thẻ thành viên có không shop", "chính sách cho khách quen shop", 
+        "có chương trình khách hàng thân thiết không shop", "khách hàng thân thiết được ưu đãi gì shop",
+        "thẻ thành viên shop thế nào"
+      ],
+      "responses": [
+        "Shop có chính sách tích điểm cho khách hàng thân thiết. ❤️",
+        "Khách hàng thân thiết sẽ nhận ưu đãi giảm giá và quà tặng đặc biệt!"
+      ]
+    },
+    {
+      "tag": "hoi_hoan_tien",
+      "patterns": [
+        "hoàn tiền thế nào", "muốn hoàn tiền", "được hoàn tiền không", "chính sách hoàn tiền",
+        "hoàn tiền ra sao", "có hoàn tiền không", "hoàn tiền sản phẩm thế nào",
+        "muốn hoàn tiền sản phẩm", "hoàn tiền được không shop", "chính sách hoàn tiền shop",
+        "hoàn tiền ra sao shop", "có hỗ trợ hoàn tiền không", "hoàn tiền sản phẩm ra sao",
+        "muốn hoàn tiền đơn hàng", "hoàn tiền được không vậy", "chính sách hoàn tiền ra sao",
+        "có hoàn tiền cho sản phẩm không", "hoàn tiền thế nào shop", "muốn hoàn tiền sp này",
+        "hoàn tiền đơn hàng ra sao", "có hoàn tiền sản phẩm không shop", "hoàn tiền được không shop",
+        "chính sách hoàn tiền của shop", "hoàn tiền sản phẩm thế nào shop", "có hoàn tiền đơn hàng không"
+      ],
+      "responses": [
+        "Nếu sản phẩm lỗi hoặc sai mẫu, shop sẽ hoàn tiền 100% cho bạn. 💵",
+        "Bạn vui lòng liên hệ CSKH để được hướng dẫn chi tiết hoàn tiền nhé!"
+      ]
+    },
+    {
+      "tag": "hoi_ban_si",
+      "patterns": [
+        "có bán sỉ không", "mua số lượng lớn", "giá sỉ thế nào", "bán sỉ ra sao",
+        "có hỗ trợ bán sỉ không", "mua sỉ được không", "giá sỉ của shop", 
+        "bán sỉ sản phẩm thế nào", "có bán sỉ sp không", "mua số lượng lớn ra sao",
+        "giá sỉ sản phẩm shop", "bán sỉ được không shop", "có hỗ trợ mua sỉ không",
+        "giá sỉ thế nào shop", "mua sỉ sản phẩm ra sao", "có bán sỉ hàng handmade không",
+        "mua số lượng lớn giá thế nào", "bán sỉ shop ra sao", "có hỗ trợ bán sỉ sp không",
+        "giá sỉ của sản phẩm này", "mua sỉ sp thế nào shop", "có bán sỉ cho đơn lớn không",
+        "giá sỉ sản phẩm ra sao shop", "bán sỉ hàng shop thế nào", "có hỗ trợ mua sỉ không shop"
+      ],
+      "responses": [
+        "Shop có hỗ trợ bán sỉ cho đơn hàng số lượng lớn. 📦",
+        "Liên hệ CSKH để nhận báo giá sỉ và chính sách hợp tác nhé!"
+      ]
+    },
+    {
+      "tag": "gui_feedback",
+      "patterns": [
+        "gửi feedback", "muốn góp ý", "đóng góp ý kiến", "gửi ý kiến", "feedback shop",
+        "muốn gửi feedback", "góp ý cho shop", "đóng góp ý kiến shop", "gửi phản hồi",
+        "muốn góp ý shop", "feedback về sản phẩm", "gửi ý kiến cho shop", 
+        "đóng góp ý kiến thế nào", "gửi feedback ra sao", "muốn gửi ý kiến shop",
+        "góp ý sản phẩm shop", "feedback shop thế nào", "gửi phản hồi shop",
+        "muốn đóng góp ý kiến", "gửi feedback sản phẩm", "góp ý cho shop ra sao",
+        "đóng góp ý kiến shop thế nào", "gửi ý kiến sản phẩm shop", "feedback về shop",
+        "muốn gửi phản hồi shop"
+      ],
+      "responses": [
+        "Cảm ơn bạn, shop luôn trân trọng mọi góp ý để cải thiện dịch vụ. 🙏",
+        "Bạn có thể gửi feedback trực tiếp tại đây hoặc qua email CSKH nhé!"
+      ]
+    },
+    {
+      "tag": "khieu_nai",
+      "patterns": [
+        "khiếu nại", "muốn phản ánh", "báo lỗi sản phẩm", "phàn nàn sản phẩm",
+        "khiếu nại shop", "phản ánh về sản phẩm", "báo lỗi sp", "muốn khiếu nại",
+        "khiếu nại ra sao", "phản ánh thế nào", "báo lỗi sản phẩm shop", 
+        "khiếu nại sản phẩm thế nào", "muốn phản ánh shop", "báo lỗi sp ra sao",
+        "khiếu nại về sản phẩm", "phản ánh sản phẩm shop", "báo lỗi hàng shop",
+        "muốn khiếu nại shop", "khiếu nại sp ra sao shop", "phản ánh về sp thế nào",
+        "báo lỗi sản phẩm thế nào shop", "khiếu nại hàng shop", "phản ánh hàng shop",
+        "muốn báo lỗi sản phẩm", "khiếu nại sản phẩm shop thế nào"
+      ],
+      "responses": [
+        "Shop rất tiếc về trải nghiệm chưa tốt của bạn. 😥",
+        "Vui lòng gửi chi tiết khiếu nại để CSKH hỗ trợ nhanh chóng!"
+      ]
+    },
+    {
+      "tag": "hoi_tu_van",
+      "patterns": [
+        "cần tư vấn", "cho mình xin tư vấn", "giúp mình chọn sản phẩm", "tư vấn sản phẩm",
+        "cần hỗ trợ chọn hàng", "tư vấn sp thế nào", "giúp mình chọn món này",
+        "cần tư vấn sản phẩm shop", "cho mình xin tư vấn sp", "tư vấn hàng handmade",
+        "giúp mình chọn sản phẩm shop", "cần tư vấn món nào đẹp", "tư vấn sản phẩm ra sao",
+        "cho mình xin tư vấn shop", "giúp mình chọn sp handmade", "cần hỗ trợ tư vấn",
+        "tư vấn sản phẩm shop thế nào", "cho mình xin tư vấn sản phẩm", "giúp mình chọn hàng",
+        "cần tư vấn sp handmade", "tư vấn món nào hot", "cho mình xin tư vấn hàng shop",
+        "giúp mình chọn sản phẩm đẹp", "cần tư vấn sản phẩm nào shop", "tư vấn sp ra sao shop"
+      ],
+      "responses": [
+        "Bạn muốn tìm sản phẩm loại nào? Mình sẽ tư vấn ngay cho bạn. 💡",
+        "Shop có nhiều mẫu handmade đa dạng, mình sẽ gợi ý theo nhu cầu của bạn!"
+      ]
+    },
+    {
+      "tag": "hoi_workshop",
+      "patterns": [
+        "workshop",
+        "có lớp học handmade không",
+        "học làm đồ handmade ở đâu",
+        "workshop handmade",
+        "có lớp học làm đồ không",
+        "lớp học handmade shop",
+        "workshop của shop",
+        "shop có mở lớp học không",
+        "có dạy làm đồ handmade không",
+        "muốn tham gia workshop",
+        "cách đăng ký workshop",
+        "khi nào có workshop",
+        "workshop gần nhất",
+        "shop có tổ chức lớp handmade không",
+        "học handmade bao nhiêu tiền",
+        "thời gian học handmade",
+        "địa điểm tổ chức workshop",
+        "có lớp học cuối tuần không",
+        "lịch học workshop",
+        "có khóa học handmade online không"
+      ],
+      "responses": [
+        "Shop thường tổ chức workshop handmade theo tháng. 🎨",
+        "Bạn có thể theo dõi fanpage để cập nhật lịch workshop mới nhất nhé!",
+        "Để biết lịch cụ thể, vui lòng inbox fanpage hoặc gọi hotline để được hỗ trợ."
+      ]
+    },
+    {
+      "tag": "hoi_lien_he_cskh",
+      "patterns": [
+        "liên hệ CSKH",
+        "cần hỗ trợ",
+        "số điện thoại CSKH",
+        "email CSKH",
+        "shop có hotline không",
+        "liên hệ chăm sóc khách hàng",
+        "cách chat với CSKH",
+        "làm sao liên lạc shop",
+        "inbox CSKH",
+        "shop có zalo không",
+        "shop có fanpage không",
+        "cách để được tư vấn",
+        "muốn nói chuyện với nhân viên shop",
+        "shop có livechat không",
+        "liên hệ shop",
+        "hỗ trợ khách hàng",
+        "tư vấn mua hàng",
+        "shop có số điện thoại không",
+        "cách liên hệ nhanh nhất",
+        "cần tư vấn gấp"
+      ],
+      "responses": [
+        "Bạn có thể liên hệ CSKH qua hotline 1900-xxxx hoặc email: cskh@handmade.vn 📞",
+        "CSKH online từ 8h–22h mỗi ngày, sẵn sàng hỗ trợ bạn!",
+        "Bạn cũng có thể nhắn tin trực tiếp fanpage Facebook để được phản hồi nhanh."
+      ]
+    }
+  ]
+}

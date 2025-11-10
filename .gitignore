@@ -1,0 +1,113 @@
+#########################
+# Laravel & PHP
+#########################
+
+/vendor
+/node_modules
+/public/storage
+/public/hot
+/storage/*.key
+/storage/pail
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/bootstrap/cache/*
+composer.lock
+phpunit.xml
+.phpunit.result.cache
+/.phpunit.cache
+
+#########################
+# Environment
+#########################
+
+.env
+.env.*
+!.env.example
+Homestead.json
+Homestead.yaml
+
+#########################
+# Python & AI
+#########################
+
+# Virtual environment
+venv/
+*/venv/
+python-ai/venv/
+env/
+.venv/
+
+# PyTorch / ML models
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+*.ckpt
+*.weights
+*.bin
+*.dat
+*.npz
+*.npy
+*.pb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build & cache
+dist/
+build/
+*.egg-info/
+
+#########################
+# Flutter & Dart
+#########################
+
+.dart_tool/
+.build/
+.packages
+.pub-cache/
+.pub/
+
+android/
+ios/
+linux/
+macos/
+windows/
+
+build/
+flutter_export_environment.sh
+
+#########################
+# Logs & system files
+#########################
+
+*.log
+Thumbs.db
+.DS_Store
+*.tmp
+*.swp
+
+#########################
+# IDE / Editor settings
+#########################
+
+/.idea
+/.vscode
+/.fleet
+/.zed
+.phpactor.json
+
+#########################
+# Others
+#########################
+
+auth.json
+npm-debug.log
+yarn-error.log

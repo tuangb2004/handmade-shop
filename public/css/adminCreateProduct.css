@@ -1,0 +1,18 @@
+.form-row { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; }
+.form-group { flex: 1; display: flex; flex-direction: column; }
+.form-control { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+.form-select { padding: 8px; border-radius: 4px; }
+
+.variants-container { border: 1px dashed #ccc; padding: 10px; border-radius: 6px; margin-bottom: 15px; display: flex; flex-direction: column; gap: 10px; }
+.variant-row { display: flex; gap: 10px; }
+.variant-row input { flex: 1; }
+
+.btn-add-variant { background: #28a745; color: #fff; border: none; border-radius: 4px; padding: 5px 10px; cursor: pointer; align-self: flex-start; }
+
+.form-buttons { display: flex; gap: 10px; margin-top: 20px; }
+.btn-back { background: #dc3545; color: #fff; padding: 8px 15px; border-radius: 4px; border: none; cursor: pointer; }
+.btn-update { background: #28a745; color: #fff; padding: 8px 15px; border-radius: 4px; border: none; cursor: pointer; }
+
+.image-preview { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+.preview-img { width: 80px; height: 80px; object-fit: cover; border: 1px solid #ccc; border-radius: 4px; }
+.checkbox-inline { display: inline-block; margin-right: 15px; }

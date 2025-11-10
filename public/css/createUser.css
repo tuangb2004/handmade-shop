@@ -1,0 +1,131 @@
+/* Body không scroll */
+body {
+    overflow: hidden; /* tắt scroll trang */
+}
+
+/* Container form người dùng */
+.user-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Tiêu đề */
+.user-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form */
+.user-form {
+    background-color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e0e0e0;
+    padding: 28px 32px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Form group */
+.user-form .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label */
+.user-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #555555;
+}
+
+/* Input & select */
+.user-form input,
+.user-form select {
+    padding: 10px 14px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.user-form input:focus,
+.user-form select:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+/* Nút form */
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-start; /* quay lại bên trái, lưu bên phải */
+    margin-top: 12px;
+}
+
+/* Nút lưu */
+.btn-success {
+    background-color: #4CAF50;
+    color: #222222;
+    border: 2px solid #1d6220;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Nút lưu - xanh biển */
+.btn-success {
+    background-color: #2196F3; /* xanh biển */
+    color: #fff;
+    border: 2px solid #1769aa; /* border xanh đậm */
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-success:hover {
+    background-color: #1976d2; /* xanh biển đậm khi hover */
+    border-color: #0d47a1;      /* border đậm hơn */
+}
+
+/* Nút quay lại - xanh lá */
+.btn-secondary {
+    background-color: #4CAF50;   /* xanh lá */
+    color: #222222;
+    border: 2px solid #1d6220;   /* border đậm hơn */
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #45a049;  
+    border-color: #166217;     
+}
+
+/* Icon mũi tên trước nút quay lại */
+.btn-secondary::before {
+    margin-right: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}

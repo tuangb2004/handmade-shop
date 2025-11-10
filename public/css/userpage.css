@@ -1,0 +1,369 @@
+:root {
+    --primary: #4CAF50;
+    --secondary: #6b8e6b; 
+    --light-red: #fff1ee;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        sans-serif;
+    background-color: #f5f5f5;
+}
+
+.main-container {
+    width: 1200px;
+    margin: 0 auto 0;
+    padding: 0 20px;
+    display: flex;
+    gap: 16px;
+}
+
+/* ============================================================================================================ */
+
+/* START: SIDEBAR */
+.sidebar {
+    width: 180px;
+    background: white;
+    border-radius: 8px;
+    height: fit-content;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.sidebar-menu li {
+    margin-bottom: 8px;
+}
+.sidebar-menu a,
+.sidebar-menu .logout-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #444;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+.sidebar-menu a i,
+.sidebar-menu .logout-link i {
+    min-width: 20px;
+    text-align: center;
+    flex-shrink: 0;
+    color: inherit;
+}
+.sidebar-menu a span,
+.sidebar-menu .logout-link span {
+    flex: 1;
+}
+
+.sidebar-menu a:hover {
+    background-color: #e6f5ea;
+    color: #2e7d32;
+    transform: translateX(2px);
+}
+.sidebar-menu a.active {
+    background-color: #4caf50;
+    color: #fff;
+    font-weight: 600;
+    border-left: 4px solid #388e3c;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+/* Logout link riêng: màu đỏ */
+.sidebar-menu .logout-link {
+    color: #ff4d4d;
+}
+.sidebar-menu .logout-link:hover {
+    background-color: #ffeaea;
+    color: #c0392b;
+}
+.sidebar-menu a::before,
+.sidebar-menu .logout-link::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    border-radius: 8px 0 0 8px;
+    background: rgba(76, 175, 80, 0.08);
+    transition: width 0.3s;
+}
+.sidebar-menu a:hover::before,
+.sidebar-menu .logout-link:hover::before {
+    width: 100%;
+    background: rgba(255, 77, 77, 0.1);
+}
+/* END: SIDEBAR */
+
+/* ============================================================================================================ */
+.content {
+    flex: 1;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.order-tabs {
+    display: flex;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.tab {
+    padding: 15px 20px;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    color: #666;
+    font-weight: 500;
+    transition: all 0.2s;
+    position: relative;
+    text-decoration: none;
+}
+
+.tab:hover {
+    color: #4caf50;
+    text-decoration: none;
+}
+
+.tab.active {
+    color: #4caf50;
+    border-bottom-color: #4caf50;
+    text-decoration: none;
+}
+
+.tab.has-badge::after {
+    content: attr(data-count);
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #4caf50;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 6px;
+    font-size: 11px;
+    font-weight: bold;
+    min-width: 18px;
+    text-align: center;
+}
+
+.container .search-bar {
+    padding: 15px 20px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.container .search-input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.container .search-input:focus {
+    border-color: #4caf50;
+    outline: none;
+}
+
+.container .search-input::placeholder {
+    color: #999;
+}
+
+.order-list {
+    padding: 20px;
+}
+
+.order-item {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.order-header {
+    background: #fafafa;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.shop-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.shop-badge {
+    background: #4caf50;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.order-status {
+    color: #4caf50;
+    font-weight: 500;
+}
+
+.order-content {
+    padding: 15px 20px;
+}
+
+.product-info {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.product-image {
+    width: 80px;
+    height: 80px;
+    background: #f5f5f5;
+    border-radius: 4px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-details {
+    flex: 1;
+}
+
+.product-title {
+    color: #333;
+    margin-bottom: 5px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.product-variant {
+    color: #666;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.product-quantity {
+    color: #666;
+    font-size: 12px;
+}
+
+.product-price {
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.old-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 12px;
+}
+
+.current-price {
+    color: #4caf50;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.order-footer {
+    text-align: right;
+    padding: 15px 20px;
+    border-top: 1px solid #e5e5e5;
+    background: #fafafa;
+}
+
+.total-amount {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4caf50;
+    margin-bottom: 10px;
+}
+
+.order-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.btn {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background: #f5f5f5;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #4caf50;
+    border-color: #6bcc6f !important;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #125e16 !important;
+    text-decoration: none;
+}
+
+.btn-sidebar {
+    position: relative;
+    left: 10px;
+}
+
+.icon {
+    font-size: 16px;
+}
+
+.user-profile {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.profile-info h2 {
+    color: #4caf50;
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+}
+
+.profile-info p {
+    color: #666;
+    margin: 5px 0;
+}
+
+/* Remove underlines from all links */
+a {
+    text-decoration: none !important;
+}
+
+a:hover {
+    text-decoration: none !important;
+}
+
